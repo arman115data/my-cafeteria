@@ -1,0 +1,10 @@
+*{
+    margin-left: 2px;
+}
+
+.bgcolor{
+    background-color: aqua;
+    
+    border-radius: 5px;
+    border: 2px solid brown;
+}
